@@ -23,7 +23,7 @@ jobs:
 
       - name: Package the extension
         run: |
-          tar -czvf pg_ts_semantic_headline.tar.gz path/to/compiled/files
+          tar -czvf pg_ts_semantic_headline.tar.gz tsp_semantic_headline--1.0.sql tsp_semantic_headline.control
 
       - name: Create Release
         id: create_release
